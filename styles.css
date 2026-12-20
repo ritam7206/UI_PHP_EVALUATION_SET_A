@@ -1,0 +1,102 @@
+:root {
+    --leaf-dark: #174b35;
+    --leaf: #198754;
+    --leaf-light: #dcefe3;
+}
+
+body {
+    background: #f7faf7;
+    color: #23332a;
+}
+
+.brand {
+    color: var(--leaf-dark);
+    font-size: 1.5rem;
+    font-weight: 750;
+    letter-spacing: -0.04em;
+}
+
+.auth-page {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #eff8f1, #f8faf8 55%, #e8f3eb);
+}
+
+.auth-card {
+    max-width: 720px;
+    border: 0;
+    border-radius: 1rem;
+}
+
+.form-card {
+    max-width: 760px;
+    border: 0;
+    border-radius: 1rem;
+}
+
+.carousel-image {
+    height: clamp(220px, 34vw, 390px);
+    object-fit: cover;
+    filter: brightness(0.78);
+}
+
+.carousel-caption {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+}
+
+.carousel-caption h2 {
+    font-size: clamp(1.4rem, 3vw, 2.4rem);
+    font-weight: 700;
+}
+
+.plant-table {
+    min-width: 1050px;
+    background: #fff;
+}
+
+.plant-table thead {
+    color: #fff;
+    background: linear-gradient(110deg, #14532d, #198754, #62a66f, #14532d);
+    background-size: 250% 100%;
+    animation: leaf-gradient 9s ease infinite;
+}
+
+.plant-table thead th {
+    background: transparent;
+    border: 0;
+    white-space: nowrap;
+}
+
+.plant-table tbody tr {
+    transform-origin: center;
+    transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.plant-table tbody tr:hover {
+    position: relative;
+    z-index: 1;
+    background-color: #eff8f1;
+    box-shadow: 0 4px 12px rgba(23, 75, 53, 0.12);
+    transform: scale(1.003) translateY(-1px);
+}
+
+@keyframes leaf-gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .plant-table thead {
+        animation: none;
+    }
+
+    .plant-table tbody tr {
+        transition: none;
+    }
+}
